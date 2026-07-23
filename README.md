@@ -7,14 +7,12 @@ A modern desktop application built with **Python** and **PySide6** that analyzes
 ---
 
 ## 📸 Screenshots
-
-> Add screenshots of your application here.
-
-### Password Analyzer
-"C:\Users\YADHUNANTHER JK\OneDrive\Pictures\Screenshots\Screenshot 2026-07-23 113141.png"
-
+   ### Password Analyzer
+  <img width="807" height="622" alt="Screenshot 2026-07-23 113141" src="https://github.com/user-attachments/assets/f312e56f-fa4e-4443-955e-10892d8d5a00" />
 ### Password Generator
-"C:\Users\YADHUNANTHER JK\OneDrive\Pictures\Screenshots\Screenshot 2026-07-23 113107.png"
+<img width="807" height="692" alt="Screenshot 2026-07-23 113107" src="https://github.com/user-attachments/assets/85c2605e-5a87-492a-aef5-9e261ce76a78" />
+
+
 
 ---
 
