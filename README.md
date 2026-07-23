@@ -11,10 +11,10 @@ A modern desktop application built with **Python** and **PySide6** that analyzes
 > Add screenshots of your application here.
 
 ### Password Analyzer
-![Analyzer]("C:\Users\YADHUNANTHER JK\OneDrive\Pictures\Screenshots\Screenshot 2026-07-23 113141.png")
+"C:\Users\YADHUNANTHER JK\OneDrive\Pictures\Screenshots\Screenshot 2026-07-23 113141.png"
 
 ### Password Generator
-![Generator]("C:\Users\YADHUNANTHER JK\OneDrive\Pictures\Screenshots\Screenshot 2026-07-23 113107.png")
+"C:\Users\YADHUNANTHER JK\OneDrive\Pictures\Screenshots\Screenshot 2026-07-23 113107.png"
 
 ---
 
